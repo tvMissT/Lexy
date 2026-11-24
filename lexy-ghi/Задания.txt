@@ -1,0 +1,32 @@
+Lexy G–H–I: состав заданий (в игре порядок меняется)
+
+1. Hh — goat — cross
+2. Hh — hot dog — tick
+3. Gg — ink — cross
+4. Ii — glove — cross
+5. Hh — horse — tick
+6. Gg — glove — tick
+7. Gg — girl — tick
+8. Ii — glass — cross
+9. Ii — girl — cross
+10. Gg — iguana — cross
+11. Gg — horse — cross
+12. Hh — house — tick
+13. Hh — hat — tick
+14. Ii — hippo — cross
+15. Hh — hand — tick
+16. Gg — green — tick
+17. Gg — goat — tick
+18. Ii — igloo — tick
+19. Gg — gorilla — tick
+20. Hh — grandpa — cross
+21. Ii — hand — cross
+22. Gg — hat — cross
+23. Ii — house — cross
+24. Gg — gift — tick
+25. Ii — ink — tick
+26. Hh — hippo — tick
+27. Hh — gorilla — cross
+28. Ii — gift — cross
+29. Hh — grandma — cross
+30. Ii — insect — tick
